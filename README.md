@@ -1,150 +1,201 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2F81F7&height=220&section=header&text=Karanjot%20Singh%20Chauhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%2F%20ML%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20Agentic%20AI&descSize=18&descAlignY=55"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=220&section=header&text=Hi%20There,%20I'm%20Karanjot%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20|%20AI/ML%20Engineer&descAlignY=58&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Machine+Learning+%7C+Deep+Learning+%7C+Generative+AI;Building+RAG+Pipelines+%26+Agentic+AI+Systems;Fine-Tuning+LLMs+with+LoRA+%2B+PEFT;CS+Undergrad+%40+Thapar+Institute+%7C+CGPA+9.3;Currently+Sharpening+DSA+%2B+System+Design" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/karanjot-singh-chauhan/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Karan_3004/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://drive.google.com/file/d/12aCxWohXjMMr9BXMe74Abh8q2mqj3Quz/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=readdotcv&logoColor=white" />
+  </a>
+  <a href="mailto:youremail@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<br/>
-
-<a href="https://www.linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://leetcode.com/u/Karan_3004/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="mailto:kchauhan_be23@thapar.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/karanjotsingh1" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=karanjotsingh1&label=Profile%20Views&color=2F81F7&style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/karanjotsingh1?label=Followers&style=for-the-badge&color=2F81F7"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=110&lines=Building+AI+that+solves+real+problems;Machine+Learning+%7C+Deep+Learning+%7C+Generative+AI;RAG+Systems+%7C+Agentic+AI+%7C+LLMs;Always+Learning+%7C+Always+Building" />
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+---
 
-### 🧠 About Me
 
-```yaml
-name: Karanjot Singh Chauhan
-role: CS Undergraduate @ Thapar Institute of Engineering & Technology
-batch: 2023 - 2027
-cgpa: 9.3
-focus: [Machine Learning, LLMs, RAG, Agentic AI, System Design]
-currently_building: JobLensAI - AI Career Intelligence Platform
-currently_learning: [Data Structures & Algorithms, System Design, Advanced LLM Fine-Tuning]
-philosophy: "Understand deeply, don't memorize. Learn by building."
-```
+## 🧑‍💻 About Me
 
-- 🔭 Building **JobLensAI** — an AI career-intelligence platform combining ML, RAG & Agentic AI
-- 💼 IT Intern @ **The Indian Express** — hands-on with enterprise data-center ops & system design
-- 🧩 Deep-diving into **LLM fine-tuning (LoRA/PEFT)**, semantic search & vector retrieval
-- 🌱 Currently sharpening **DSA in C++** and **System Design fundamentals**
-- ⚡ Fun fact: I'd rather spend 3 hours understanding *why* something works than 10 minutes memorizing that it does
-- 📫 Reach me at **kchauhan_be23@thapar.edu**
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+- 🎓 B.Tech in **Computer Science &amp; Engineering** at **Thapar Institute of Engineering &amp; Technology** — Class of 2027, **CGPA: 9.3**
+- 🧠 Deeply exploring **Machine Learning, Deep Learning, Generative AI, Agentic AI**, and **Large Language Models (LLMs)**
+- 🏗️ I enjoy going beyond surface-level usage — understanding *how* systems work internally and applying that to build real, working products
+- 💻 Strong foundation in **DSA (C++), Python, SQL**, and full-stack AI application development
+- 🏢 Completed an IT internship at **Indian Express Group**, exploring enterprise data-center architecture and system design
+- 🌱 Currently deepening my knowledge of **RAG pipelines, LangGraph agents, and fine-tuning LLMs**
+- ⚡ Fun fact: I'd rather spend a weekend debugging a vector database than not build anything at all
 
-### 🛠️ Tech Arsenal
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,vscode,jupyter&theme=dark&perline=8"/>
+**Languages**
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white)
 
-<br/><br/>
+**AI / ML / GenAI**
+<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-006ACC?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/FAISS-00A1D6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/LoRA%2FPEFT-6E56CF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Unsloth-FF6600?style=for-the-badge"/>
+**Tools &amp; Platforms**
+<br/>
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-00A1C9?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white)
 
 </div>
 
-<details>
-<summary>📈 <b>Skill Proficiency (click to expand)</b></summary>
-<br/>
+---
 
-**Python** `████████████████████` 95%
-**Machine Learning** `█████████████████░░░` 88%
-**RAG / LLM Engineering** `████████████████████` 92%
-**C++ / DSA** `███████████████░░░░░` 78%
-**System Design** `█████████████░░░░░░░` 65%
-**SQL / Databases** `██████████████░░░░░░` 70%
-
-</details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔍 Finance-Specific LLM using LLaMA-3 & RAG
-Fine-tuned **LLaMA-3-8B-Instruct** with LoRA for domain-adapted Q&A over SEC 10-K filings. End-to-end RAG pipeline (FAISS + transformer embeddings) with live SEC-API ingestion.
+### 🧭 [JobLensAI — Career Intelligence Platform](https://github.com/karanjotsingh1)
 
-`Python` `LangChain` `FAISS` `Unsloth` `PEFT`
+An AI-powered career intelligence platform combining **ML, RAG, and Agentic AI** to help job seekers understand skill demand, optimize resumes, and get personalized career guidance.
+
+**Highlights**
+- 📈 ML model trained on job postings to predict in-demand skills
+- 🔍 Semantic resume-to-JD matching using vector embeddings
+- 🤖 Autonomous **LangGraph** Career Coach for roadmaps &amp; bullet rewrites
+- 📊 Interactive Streamlit dashboard
+
+`Python` `XGBoost` `LangChain` `LangGraph` `Groq` `FAISS` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧑‍💼 JobLensAI — Career Intelligence Platform
-XGBoost skill-prediction model (SHAP-explainable) + semantic resume-job matching via HuggingFace/FAISS + LangGraph-powered AI career coach.
+### 💰 [Finance-Specific LLM (LLaMA-3 + RAG)](https://github.com/karanjotsingh1)
 
-`ML` `RAG` `Agentic AI` `LangGraph`
+A domain-specialized financial Q&amp;A system that fine-tunes **LLaMA-3-8B** with LoRA and grounds answers in real **SEC filings** using retrieval-augmented generation.
+
+**Highlights**
+- 🎯 LoRA fine-tuning for financial-domain understanding
+- 📄 FAISS-based semantic retrieval over 10-K/10-Q filings
+- 🚫 Reduces hallucination by grounding responses in real documents
+
+`Python` `LLaMA-3` `LoRA` `PEFT` `FAISS` `Unsloth` `TRL`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 📄 Research Paper Chatbot (Gen AI)
-Multi-paper RAG system, persistent FAISS indexing, MMR retrieval, hallucination-aware out-of-scope detection, page-level citations.
+### 📚 [Research Paper Chatbot](https://github.com/karanjotsingh1)
 
-`LangChain` `FAISS` `Semantic Search`
+A document-intelligence chatbot that lets users converse with one or multiple research papers and get answers backed by **page-level citations**.
+
+**Highlights**
+- 📎 Multi-PDF Q&amp;A with persistent FAISS indexing
+- 🧵 Conversational memory &amp; multi-turn follow-ups
+- 🔗 Every answer is traceable to its source page
+- ⚡ Streaming responses with out-of-scope detection
+
+`Python` `LangChain` `FAISS` `Groq LLaMA-3.3-70B` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-#### 💡 More Coming Soon
-Actively shipping new AI-powered projects — check my pinned repos below for the latest.
+### ➕ More on my GitHub
+
+I'm constantly building and experimenting — check out my pinned repositories for the latest work in AI, ML systems, and applied engineering.
+
+<br/>
+
+[![View All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/karanjotsingh1?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+---
 
-### 📊 GitHub Analytics
+## 💼 Experience
+
+<details open>
+<summary><b>🖥️ IT Intern — Data Center Operations, Indian Express Group, Noida</b> (2 Months)</summary>
+<br/>
+
+Hands-on exposure to enterprise-scale server infrastructure and the end-to-end technical workflow behind a large-scale newspaper publishing operation.
+
+- **Network &amp; Request Lifecycle:** DNS resolution, API Gateway, Load Balancers, public IP assignment, and how switches/routers/firewalls interact
+- **Enterprise Architecture:** Studied a segregated server architecture — `NewsWrap Server` (news), `PhotoWeb Server` (media), `LayoutX Server` (layout), `Asura Server` (pagination/QC), and the internally built `Quark` application unifying them
+- **Business Systems:** Explored internal tools including `LMS` (attendance), `CRM` (client relationship management), and `SAP` (advertisement scheduling)
+- **Cross-Team Workflow:** Traced the full advertisement lifecycle — from Marketing's Release Order → Scheduling → Print/Production
+- **Self-Driven Study:** Used this exposure as a springboard to study **System Design** — HLD/LLD, horizontal/vertical scaling, pub-sub (SNS/SQS), event-driven architecture, dead letter queues, CDNs, rate limiting, serverless computing, Docker &amp; Kubernetes
+
+</details>
+
+---
+
+## 📫 Connect With Me
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=karanjotsingh1&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karanjotsingh1&layout=compact&theme=radical&hide_border=true"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=karanjotsingh1&theme=radical&hide_border=true"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karanjotsingh1&theme=react-dark&hide_border=true&area=true"/>
+| | |
+|:---:|:---|
+| 💼 | [LinkedIn — Karanjot Singh Chauhan](https://www.linkedin.com/in/karanjot-singh-chauhan/) |
+| 🧑‍💻 | [GitHub — @karanjotsingh1](https://github.com/karanjotsingh1) |
+| 🧩 | [LeetCode — Karan_3004](https://leetcode.com/u/Karan_3004/) |
+| 📄 | [Resume](https://drive.google.com/file/d/12aCxWohXjMMr9BXMe74Abh8q2mqj3Quz/view?usp=drive_link) |
 
 </div>
 
-### 🏆 LeetCode Progress
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://leetcard.jacoblin.cool/Karan_3004?theme=dark&font=baloo2&ext=heatmap"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=karanjotsingh1&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;bg_color=0D1117"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karanjotsingh1&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=karanjotsingh1&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=karanjotsingh1&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;area=true"/>
+
+<br/><br/>
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Karan_3004?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap)](https://leetcode.com/u/Karan_3004/)
+
 </div>
 
+---
 
 <div align="center">
 
-## 💭 Philosophy
+### 💭 "⭐ Success starts with self-belief, but it's sustained by consistency."
 
-<i>"Hard work beats talent when talent doesn't work hard."</i>
-<br>
-<b>— Tim Notke</b>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2F81F7,100:00C9A7&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8B5CF6,100:6366F1&amp;height=100&amp;section=footer"/>
 
 </div>
