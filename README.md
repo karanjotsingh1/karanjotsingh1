@@ -33,7 +33,7 @@
 - 💻 Strong foundation in **DSA (C++), Python, SQL**, and full-stack AI application development
 - 🏢 Completed an IT internship at **Indian Express Group**, exploring enterprise data-center architecture and system design
 - 🌱 Currently deepening my knowledge of **RAG pipelines, LangGraph agents, and fine-tuning LLMs**
-- ⚡ Fun fact: I'd rather spend a weekend debugging a vector database than not build anything at all
+- ⚡ Fun fact: I believe the best way to learn is to build something that breaks.
 
 <br clear="right"/>
 
