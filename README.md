@@ -9,7 +9,7 @@
   <a href="https://leetcode.com/u/Karan_3004/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://drive.google.com/file/d/12aCxWohXjMMr9BXMe74Abh8q2mqj3Quz/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1iyjg35Cv9YqyZ6-Kypvir45aOC3S1lNQ/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=readdotcv&logoColor=white" />
   </a>
   <a href="mailto:youremail@example.com">
