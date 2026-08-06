@@ -92,6 +92,7 @@ An AI-powered career intelligence platform combining **ML, RAG, and Agentic AI**
 
 </td>
 <td width="50%" valign="top">
+  
 ### 🚀 [QueryBridge – LLM-Powered Data Assistant](https://karanjotsingh1-querybridge-app.streamlit.app/)
 
 An intelligent **NL2SQL data analytics platform** that bridges natural language and relational databases using **Generative AI**. Built with **Groq Llama 3.3 70B**, QueryBridge converts user questions into executable SQL, automatically repairs failed queries through an autonomous feedback loop, and delivers explainable insights over uploaded CSV and Excel datasets.
