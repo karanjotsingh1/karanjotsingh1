@@ -95,22 +95,16 @@ An AI-powered career intelligence platform combining **ML, RAG, and Agentic AI**
 
 </td>
 <td width="50%" valign="top">
+### 🚀 [QueryBridge – LLM-Powered Data Assistant](https://karanjotsingh1-querybridge-app.streamlit.app/)
 
-### 💰 [Finance-Specific LLM (LLaMA-3 + RAG)](https://github.com/karanjotsingh1)
-
-A domain-specialized financial Q&amp;A system that fine-tunes **LLaMA-3-8B** with LoRA and grounds answers in real **SEC filings** using retrieval-augmented generation.
+An intelligent **NL2SQL data analytics platform** that bridges natural language and relational databases using **Generative AI**. Built with **Groq Llama 3.3 70B**, QueryBridge converts user questions into executable SQL, automatically repairs failed queries through an autonomous feedback loop, and delivers explainable insights over uploaded CSV and Excel datasets.
 
 **Highlights**
-- 🎯 LoRA fine-tuning for financial-domain understanding
-- 📄 FAISS-based semantic retrieval over 10-K/10-Q filings
-- 🚫 Reduces hallucination by grounding responses in real documents
+- 🧠 LLM-powered Text-to-SQL generation with autonomous SQL debugging and retry mechanism
+- 📂 Serverless ETL pipeline that transforms raw tabular datasets into query-ready SQLite databases
+- 📈 Interactive analytics dashboard with SQL generation, execution, downloadable results, and AI-powered query explanations
 
-`Python` `LLaMA-3` `LoRA` `PEFT` `FAISS` `Unsloth` `TRL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`Python` `Generative AI` `Groq` `Llama 3.3 70B` `SQLite` `Pandas` `Streamlit` `Data Engineering`
 
 ### 📚 [Research Paper Chatbot](https://github.com/karanjotsingh1)
 
