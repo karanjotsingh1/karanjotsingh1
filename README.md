@@ -202,8 +202,8 @@ Hands-on exposure to enterprise-scale server infrastructure and the end-to-end t
 |:---:|:---|
 | 💼 | [LinkedIn — Karanjot Singh Chauhan](https://www.linkedin.com/in/karanjot-singh-chauhan/) |
 | 🧑‍💻 | [GitHub — @karanjotsingh1](https://github.com/karanjotsingh1) |
-| 🧩 | [LeetCode — Karan_3004](https://leetcode.com/u/Karan_3004/) |
-| 📄 | [Resume](https://drive.google.com/file/d/12aCxWohXjMMr9BXMe74Abh8q2mqj3Quz/view?usp=drive_link) |
+| 📧 | [kchauhan_be23@thapar.edu](mailto:kchauhan_be23@thapar.edu) |
+
 
 </div>
 
