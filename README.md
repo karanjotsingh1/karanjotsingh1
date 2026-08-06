@@ -76,62 +76,106 @@
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🧭 [JobLensAI — Career Intelligence Platform](https://github.com/karanjotsingh1)
+### 🧭 <a href="https://github.com/karanjotsingh1">JobLensAI — Career Intelligence Platform</a>
 
-An AI-powered career intelligence platform combining **ML, RAG, and Agentic AI** to help job seekers understand skill demand, optimize resumes, and get personalized career guidance.
+An AI-powered career intelligence platform combining **Machine Learning, Retrieval-Augmented Generation (RAG), and Agentic AI** to help users analyze resumes, identify skill gaps, predict in-demand technologies, and receive personalized career guidance.
 
-**Highlights**
-- 📈 ML model trained on job postings to predict in-demand skills
-- 🔍 Semantic resume-to-JD matching using vector embeddings
-- 🤖 Autonomous **LangGraph** Career Coach for roadmaps &amp; bullet rewrites
-- 📊 Interactive Streamlit dashboard
+#### ✨ Highlights
+
+- 📈 XGBoost model trained on real-world LinkedIn job postings
+- 🔍 Semantic Resume ↔ Job Description matching using FAISS
+- 🤖 LangGraph-powered AI Career Coach with multi-step reasoning
+- 📊 Interactive Streamlit dashboard with explainable predictions
+
+**Tech Stack**
 
 `Python` `XGBoost` `LangChain` `LangGraph` `Groq` `FAISS` `Streamlit`
 
 </td>
-<td width="50%" valign="top">
-  
-### 🚀 [QueryBridge – LLM-Powered Data Assistant](https://karanjotsingh1-querybridge-app.streamlit.app/)
 
-An intelligent **NL2SQL data analytics platform** that bridges natural language and relational databases using **Generative AI**. Built with **Groq Llama 3.3 70B**, QueryBridge converts user questions into executable SQL, automatically repairs failed queries through an autonomous feedback loop, and delivers explainable insights over uploaded CSV and Excel datasets.
-
-**Highlights**
-- 🧠 LLM-powered Text-to-SQL generation with autonomous SQL debugging and retry mechanism
-- 📂 Serverless ETL pipeline that transforms raw tabular datasets into query-ready SQLite databases
-- 📈 Interactive analytics dashboard with SQL generation, execution, downloadable results, and AI-powered query explanations
-
-`Python` `Generative AI` `Groq` `Llama 3.3 70B` `SQLite` `Pandas` `Streamlit` `Data Engineering`
-
-### 📚 [Research Paper Chatbot](https://github.com/karanjotsingh1)
-
-A document-intelligence chatbot that lets users converse with one or multiple research papers and get answers backed by **page-level citations**.
-
-**Highlights**
-- 📎 Multi-PDF Q&amp;A with persistent FAISS indexing
-- 🧵 Conversational memory &amp; multi-turn follow-ups
-- 🔗 Every answer is traceable to its source page
-- ⚡ Streaming responses with out-of-scope detection
-
-`Python` `LangChain` `FAISS` `Groq LLaMA-3.3-70B` `Streamlit`
-
-</td>
 <td width="50%" valign="top">
 
-### ➕ More on my GitHub
+### 🚀 <a href="https://karanjotsingh1-querybridge-app.streamlit.app/">QueryBridge — LLM-Powered Data Assistant</a>
 
-I'm constantly building and experimenting — check out my pinned repositories for the latest work in AI, ML systems, and applied engineering.
+An enterprise-grade **Natural Language to SQL (NL2SQL)** platform powered by **Groq Llama 3.3 70B** that enables users to query CSV and Excel datasets using plain English, automatically generating, validating, correcting, and executing SQL queries.
 
-<br/>
+#### ✨ Highlights
 
-[![View All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/karanjotsingh1?tab=repositories)
+- 🧠 Autonomous LLM self-correction loop for SQL regeneration
+- 📂 Automated CSV/Excel → SQLite ETL pipeline
+- ⚡ Real-time SQL generation, execution, and downloadable results
+- 💬 AI-generated explanations for every executed SQL query
+
+**Tech Stack**
+
+`Python` `Groq API` `Llama 3.3 70B` `SQLite` `Pandas` `Streamlit`
 
 </td>
+
 </tr>
-</table>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 📚 <a href="https://github.com/karanjotsingh1">Research Paper Chatbot</a>
+
+A Retrieval-Augmented Generation (RAG) application that enables users to converse with one or multiple research papers while providing **page-level citations** for every generated response.
+
+#### ✨ Highlights
+
+- 📄 Multi-PDF conversational chatbot
+- 🧠 Persistent FAISS vector indexing
+- 🔗 Page-level citation grounding
+- ⚡ Streaming responses with conversational memory
+
+**Tech Stack**
+
+`Python` `LangChain` `FAISS` `Groq` `Llama 3.3 70B` `Streamlit`
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🌟 More Projects
+
+I'm continuously building AI systems, LLM applications, RAG pipelines, ML solutions, and data engineering projects.
+
+Explore my GitHub profile for complete source code, technical documentation, and live demos.
+
+<br><br>
+
+<p align="center">
+
+<a href="https://github.com/karanjotsingh1?tab=repositories">
+
+<img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white">
+
+</a>
+
+</p>
 
 ---
+
+### 💡 Current Focus
+
+- 🤖 Large Language Models (LLMs)
+- 🧠 Agentic AI Systems
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 📊 Machine Learning
+- ⚙️ Data Engineering
+- ☁️ MLOps & Deployment
+
+</td>
+
+</tr>
+
+</table>
+
+--- 
 
 ## 💼 Experience
 
