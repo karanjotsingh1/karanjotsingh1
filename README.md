@@ -167,7 +167,6 @@ Explore my GitHub profile for complete source code, technical documentation, and
 - 🔍 Retrieval-Augmented Generation (RAG)
 - 📊 Machine Learning
 - ⚙️ Data Engineering
-- ☁️ MLOps & Deployment
 
 </td>
 
